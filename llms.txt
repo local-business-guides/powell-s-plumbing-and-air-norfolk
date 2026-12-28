@@ -17,8 +17,8 @@
 - Water testing service
 
 ## Guides
-- [Plumbing Company Norfolk Homeowners Can Call](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/plumbing-company-norfolk/): Looking for a Plumbing Company Norfolk homeowners can call? Get clear help with plumbing concerns in Norfolk, VA. Call Powell's Plumbing & Air today for guida
 - [Apply in Norfolk](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/apply-norfolk/): If you're asking, “apply in Norfolk?” and mean how to hire a plumbing professional, start by describing the problem and requesting an assessment, a written
+- [Norfolk Plumber for Home Plumbing Needs](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/norfolk-plumber/): Need a Norfolk Plumber for a leak, drain, or water concern? Learn what to prepare, then call Powell's Plumbing & Air in Norfolk to discuss next steps.
 - [Plumber in Norfolk](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/plumber-in-norfolk/): If you are looking for a plumber in Norfolk, choose someone who can identify the problem, explain the repair choices, and clarify what may affect the cost
 - [Best Plumber](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/best-plumber/): If you are asking “best plumber?” there is no independent ranking that settles it for every repair.
 - [Local Plumber](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/local-plumber/): If you're searching for a local plumber, choose someone who serves your area and has experience with the kind of plumbing issue you have.
@@ -30,7 +30,7 @@
 - [What to Ask Septic Contractor Before Hiring in Norfolk?](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/what-to-ask-septic-contractor-before-hiring-in-norfolk/): If you are asking, “what to ask septic contractor before hiring in norfolk,” start with questions about the exact work, permits, site conditions, cleanup, and
 - [Urgent Sewer Line Repair in Norfolk](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/urgent-sewer-line-repair-in-norfolk/): If you need urgent sewer line repair in Norfolk, stop using water if drains are backing up and call a plumbing professional to assess the line.
 - [Drainage Contractor in Norfolk for Yard Flooding](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/drainage-contractor-in-norfolk-for-yard-flooding/): If you're looking for a drainage contractor in Norfolk for yard flooding, start with a provider who can trace where the water comes from and confirm where it
-- [Norfolk Plumber for Home Plumbing Needs](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/norfolk-plumber/): Need a Norfolk Plumber for a leak, drain, or water concern? Learn what to prepare, then call Powell's Plumbing & Air in Norfolk to discuss next steps.
+- [Plumbing Company Norfolk Homeowners Can Call](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/plumbing-company-norfolk/): Looking for a Plumbing Company Norfolk homeowners can call? Get clear help with plumbing concerns in Norfolk, VA. Call Powell's Plumbing & Air today for guida
 - [Top Plumber in Norfolk for Your Home](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/top-plumber-in-norfolk/): Choose a Top Plumber in Norfolk for drain or water heater help. Call Powell's Plumbing & Air today to talk through your plumbing concern in Norfolk.
 - [Plumbing Contractor Norfolk Homeowners Can Call](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/plumbing-contractor-norfolk/): Choosing a Plumbing Contractor Norfolk homeowners can talk to starts with clear questions. Review this checklist, then call Powell's Plumbing & Air in Norfolk
 - [Plumbing Repair Norfolk Residents Can Request](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/plumbing-repair-norfolk/): Need Plumbing Repair Norfolk homeowners can arrange for a leak, drain, or water heater? Get practical next steps in Norfolk, VA. Call Powell's Plumbing & Air.
@@ -41,6 +41,7 @@
 - [Plumber Reviews Norfolk: How to Assess a Contractor](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/plumber-reviews-norfolk/): Use Plumber Reviews Norfolk to prepare better questions, understand Powell's plumbing services, and decide what to discuss for your Norfolk home.
 
 ## Newsroom
+- [Norfolk Readers Can Choose a Format for Powell's Apply Norfolk Material](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/news/2026-12-28-norfolk-readers-can-choose-a-format-for-powell-s/): Powell's Plumbing & Air published an Apply Norfolk guide, a YouTube video, a podcast episode and a SoundCloud audio version. (2026-12-28)
 - [Norfolk Homeowners Have a New Powell's Guide to Choosing a Top Plumber](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/news/2026-12-07-norfolk-homeowners-have-a-new-powell-s-guide-to/): Powell's Plumbing & Air has released a Norfolk plumbing guide, with a related YouTube video, podcast episode and SoundCloud audio version. (2026-12-07)
 - [Norfolk Residents Get New Plumbing Installation Guide and Media from Powell's](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/news/2026-12-07-norfolk-residents-get-new-plumbing-installation/): Powell's Plumbing & Air released a Norfolk plumbing installation guide this week, along with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-07)
 - [Norfolk Residents Can Read, Watch or Hear New Emergency Plumbing Material](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/news/2026-11-30-norfolk-residents-can-read-watch-or-hear-new/): Powell's Plumbing & Air shared an Emergency Plumbing Norfolk guide this week, along with a YouTube video, podcast episode and SoundCloud audio. (2026-11-30)
@@ -58,4 +59,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/powell-s-plumbing-and-air-norfolk/news/rss.xml)
-- [Main resource site](https://powells-norfolk-plumbing.localwebsites.chatgpt.site/news/2026-11-26-powell-s-plumbing-air-publishes-new-guide-to-plumbing/)
+- [Main resource site](https://powells-plumbing-air-norfolk.localwebsites.chatgpt.site/news/2026-12-24-powell-s-new-apply-norfolk-guide-gives-norfolk-readers-a/)
